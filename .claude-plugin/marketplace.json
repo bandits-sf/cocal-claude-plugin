@@ -1,0 +1,17 @@
+{
+  "name": "cocal-calendar",
+  "owner": {
+    "name": "Cocal",
+    "url": "https://cocal.io"
+  },
+  "plugins": [
+    {
+      "name": "cocal",
+      "source": "./",
+      "description": "Your calendars in one view. See your week in Claude, catch conflicts across accounts and find time with other people."
+    }
+  ],
+  "metadata": {
+    "description": "Calendar planning skills for Claude from Cocal."
+  }
+}

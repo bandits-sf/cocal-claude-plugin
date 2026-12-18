@@ -1,0 +1,21 @@
+{
+  "name": "cocal",
+  "displayName": "Cocal",
+  "version": "1.0.0",
+  "description": "Your calendars in one view. See your week in Claude, catch conflicts across accounts and find time with other people.",
+  "author": {
+    "name": "Cocal",
+    "url": "https://cocal.io"
+  },
+  "homepage": "https://cocal.io",
+  "repository": "https://github.com/bandits-sf/cocal-claude-plugin",
+  "license": "Proprietary",
+  "keywords": [
+    "calendar",
+    "scheduling",
+    "availability",
+    "planning"
+  ],
+  "privacyPolicyUrl": "https://cocal.io/privacy",
+  "icon": "./.claude-plugin/icon.png"
+}
